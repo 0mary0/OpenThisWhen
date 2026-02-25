@@ -29,7 +29,7 @@ class OpenWhenApp(ctk.CTk):
         self.login_frame = ctk.CTkFrame(self, corner_radius=20)
         self.login_frame.pack(pady=80, padx=50, fill="both", expand=True)
 
-        ctk.CTkLabel(self.login_frame, text="Hey!,", font=("Helvetica", 26, "bold"), text_color="#5dade2").pack(pady=(40, 5))
+        ctk.CTkLabel(self.login_frame, text="Welcome!", font=("Helvetica", 26, "bold"), text_color="#5dade2").pack(pady=(40, 5))
         ctk.CTkLabel(self.login_frame, text="Enter the password: ", font=("Helvetica", 14)).pack(pady=10)
         
         self.pw_entry = ctk.CTkEntry(self.login_frame, show="*", width=220, height=40, border_color="#5dade2")
